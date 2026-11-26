@@ -9,6 +9,8 @@ I kept only the USB interface, as PS/2 keyboards are becoming retro themselves.
 
 This project requires a Seeed Studio XIAO SAMD21, which has a USB-C socket. I use a USB-C male to USB-A female OTG adapter to connect a standard PC keyboard.
 
+Thanks to work of @mciucci65 there is a ready to use design of a 3D printed case [available on thingyverse](https://www.thingiverse.com/thing:7437908).
+
 <img src="media/03.assembled.jpg" alt="Assembled adapter with OTG adapter and wireless keyboard dongle" width=800>
 
 -- Maciej 'YTM/Elysium' Witkowiak
